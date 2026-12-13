@@ -1,134 +1,208 @@
-
 /* Basic Reset */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    color: #172033;
-    background-color: #ffffff;
+  font-family: Arial, sans-serif;
+  color: #172033;
+  background-color: #ffffff;
 }
 
 /* Navbar */
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
 }
 
 .logo {
-    font-size: 26px;
-    font-weight: bold;
-    color: #635bff;
-    text-decoration: none;
+  font-size: 26px;
+  font-weight: bold;
+  color: #635bff;
+  text-decoration: none;
 }
 
 .nav-links {
-    display: flex;
-    gap: 35px;
-    list-style: none;
+  display: flex;
+  gap: 35px;
+  list-style: none;
 }
 
 .nav-links a {
-    text-decoration: none;
-    color: #475569;
-    font-size: 15px;
+  text-decoration: none;
+  color: #475569;
+  font-size: 15px;
 }
 
 .nav-button,
 .hero-button {
-    background-color: #635bff;
-    color: white;
-    padding: 13px 22px;
-    border-radius: 8px;
-    text-decoration: none;
+  background-color: #635bff;
+  color: white;
+  padding: 13px 22px;
+  border-radius: 8px;
+  text-decoration: none;
 }
 
 /* Hero Section */
 .hero {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 50px;
-    padding: 100px 8%;
-    min-height: 600px;
-    background-color: #f8f9ff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 100px 8%;
+  min-height: 600px;
+  background-color: #f8f9ff;
 }
 
 .hero-content {
-    flex: 1;
+  flex: 1;
 }
 
 .hero-label {
-    color: #635bff;
-    font-weight: bold;
-    font-size: 13px;
-    letter-spacing: 2px;
-    margin-bottom: 20px;
+  color: #635bff;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
 }
 
 .hero-content h1 {
-    font-size: 55px;
-    line-height: 1.2;
-    margin-bottom: 20px;
+  font-size: 55px;
+  line-height: 1.2;
+  margin-bottom: 20px;
 }
 
 .hero-content h1 span {
-    color: #635bff;
+  color: #635bff;
 }
 
 .hero-description {
-    color: #64748b;
-    font-size: 17px;
-    line-height: 1.8;
-    max-width: 480px;
-    margin-bottom: 30px;
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 480px;
+  margin-bottom: 30px;
 }
 
 .hero-image {
-    flex: 1;
-    display: flex;
-    justify-content: center;
+  flex: 1;
+  display: flex;
+  justify-content: center;
 }
 
 .dashboard-card {
-    background: white;
-    padding: 40px;
-    border-radius: 16px;
-    width: 100%;
-    max-width: 380px;
-    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.08);
 }
 
 .dashboard-card h3 {
-    margin-bottom: 25px;
+  margin-bottom: 25px;
 }
 
 .dashboard-card p {
-    color: #64748b;
-    margin-bottom: 15px;
+  color: #64748b;
+  margin-bottom: 15px;
 }
 
 .dashboard-card h2 {
-    color: #635bff;
-    font-size: 22px;
-    margin-top: 20px;
+  color: #635bff;
+  font-size: 22px;
+  margin-top: 20px;
 }
 
 .progress-bar {
-    height: 12px;
-    background: #e5e7eb;
-    border-radius: 20px;
-    overflow: hidden;
+  height: 12px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
 }
 
 .progress {
-    width: 75%;
-    height: 100%;
-    background: #635bff;
-    border-radius: 20px;
+  width: 75%;
+  height: 100%;
+  background: #635bff;
+  border-radius: 20px;
+}
+
+/* Features Section */
+.features {
+  padding: 100px 8%;
+  text-align: center;
+}
+
+.section-heading {
+  max-width: 650px;
+  margin: 0 auto 55px;
+}
+
+.section-label {
+  color: #635bff;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 span {
+  color: #635bff;
+}
+
+.section-heading > p:last-child {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.feature-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+  padding: 35px 22px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  transition: 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.feature-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 22px;
+  background: #eeedff;
+  color: #635bff;
+  font-size: 28px;
+  border-radius: 12px;
+}
+
+.feature-card h3 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.feature-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
 }
